@@ -55,7 +55,7 @@ Kontrol deneyi: aynı üçlüler konuya göre değil rastgele dörde bölündü�
 1. Veri kümesinin sayfasında erişim koşullarını kabul edin ve "Read" yetkili bir Hugging Face token'ı alın.
 2. `contrastive_ensembles.ipynb` dosyasını Google Colab'de T4 GPU ile açın ve hücreleri sırayla çalıştırın.
 
-Modeller ve sonuçlar Google Drive'da `contrastive_ensembles` klasörüne kaydedilir (27 model). Eğitimler T4 üzerinde seed başına yaklaşık 2 saat sürer. Yarıda kalırsa defter yeniden çalıştırıldığında biten modeller atlanır.
+Modeller ve sonuçlar Google Drive'da `contrastive_ensembles` klasörüne kaydedilir (27 model). Eğitimler T4 üzerinde seed başına yaklaşık 2 saat sürer. 
 
 ## Dosyalar
 
