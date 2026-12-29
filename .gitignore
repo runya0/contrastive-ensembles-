@@ -1,0 +1,7 @@
+*.parquet
+*.npz
+*.safetensors
+modeller/
+ckpt/
+negatif_kontrol.csv
+.ipynb_checkpoints/
