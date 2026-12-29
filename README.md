@@ -1,6 +1,6 @@
 # Contrastive Ensembles
 
-Kolektif Öğrenme 2026/1 dersi, 4. proje. Türkçe bir gömme modeli, aynı pozitif/negatif çift veri kümesinin konulara ayrılmış alt kümeleriyle (uzmanlar) ve tamamıyla (tüm veri modeli) eğitilmiş; uzmanları birleştirme yöntemleri tüm veri modeliyle karşılaştırılmıştır.
+Kolektif Öğrenme 2026/1 dersi, proje. Türkçe bir gömme modeli, aynı pozitif/negatif çift veri kümesinin konulara ayrılmış alt kümeleriyle (uzmanlar) ve tamamıyla (tüm veri modeli) eğitilmiş; uzmanları birleştirme yöntemleri tüm veri modeliyle karşılaştırılmıştır.
 
 ## Veri ve model
 
@@ -14,7 +14,7 @@ Veri kümesi erişim onayı gerektirdiği ve sağlık soruları içerdiği için
 
 ## Yöntem
 
-Eğitim: `CachedMultipleNegativesRankingLoss`, 3 epok, batch 64, öğrenme oranı 2e-5, en fazla 256 token, seed 42/43/44.
+Eğitim: `CachedMultipleNegativesRankingLoss`, 3 epoch, batch 64, öğrenme oranı 2e-5, en fazla 256 token, seed 42/43/44.
 
 | Yöntem | Açıklama |
 |---|---|
